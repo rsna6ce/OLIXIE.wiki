@@ -8,7 +8,7 @@
 * SUCCESS. ->
 * RESTART. ->
 * 再起動後、時刻が表示されたらOK
-* Wifi接続設定完了したら設定は保存される
+* Wifi接続設定完了したら設定は保存され
 ## 注意
 * USBケーブルは、強く押し込んだり引っ張ったりねじったりしないでください
     * USBケーブルを接続している基板は簡易に固定されているだけなので、基板が外れて内部配線が断線する場合があります
@@ -35,14 +35,11 @@
         * Flow control: none
 * 以下、mobaXtermの操作例
     * ターミナルをCOMポートに接続する（Silicon Labs CP210x...という名前）
-    * `To specify the SSID, press the y key within 3 seconds.`  
-というメッセージが表示されたら、すぐ y Enterキーを押す
-    * `input SSID and press Enter.`  
-というメッセージが表示されたら、SSIDをキーボードで入力してEnterキーを押す
+    * `To specify the SSID, press the y key within 3 seconds.` というメッセージが表示されたら、すぐ y Enterキーを押す
+    * `input SSID and press Enter.` というメッセージが表示されたら、SSIDをキーボードで入力してEnterキーを押す
         * 入力途中の文字は表示されないが後で確認出来る
         * SSIDは、2.4GHz帯のSSIDを設定すること。ESP32の仕様で5GHz帯のSSIDには接続出来ない
-    * `input password and press Enter.`  
-というメッセージが表示されたら、パスワードを入力してEnterキーを押す
+    * `input password and press Enter.` というメッセージが表示されたら、パスワードを入力してEnterキーを押す
     * 入力した文字が表示される。設定が合っていれば yes をそうでなければ no を入力してEnterキーを押す
     ```
     SSID: (入力したSSID）
@@ -59,4 +56,5 @@
     configTime
     Thursday, January 04 2024 14:27:50
     ```
-    * OLEDパネルに時刻が表示されたらOK、Wifi接続設定は保存される
+    * 本体の液晶パネルに時刻が表示されればOK
+    * Wifi接続設定は保存される
